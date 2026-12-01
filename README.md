@@ -4,6 +4,7 @@
 > Note: the optional IAM Access Analyzer was blocked by an organization
 > service control policy in my sandbox account, so it is disabled by default
 > (`enable_access_analyzer = false`).
+
 | Area | Where |
 |------|-------|
 | Role and policy configuration (IaC) | `terraform/` |
