@@ -1,6 +1,8 @@
 # AWS IAM & Least-Privilege Access Management
 
-Configuration and review of AWS IAM roles and policies using least-privilege principles to control user and workload permissions and strengthen cloud access governance.## Deployed result
+Configuration and review of AWS IAM roles and policies using least-privilege principles to control user and workload permissions and strengthen cloud access governance.
+
+## Deployed result
 ![ci-deployer role with permission boundary](ci-deployer-boundary.png)
 
 > Note: the optional IAM Access Analyzer was blocked by an organization
