@@ -1,9 +1,9 @@
-# AWS IAM & Least-Privilege Access Management
+## Deployed result
+![ci-deployer role with permission boundary](ci-deployer-boundary.png)
 
-Configuration and review of AWS IAM roles and policies using least-privilege principles to control user and workload permissions and strengthen cloud access governance.
-
-## What this project covers
-
+> Note: the optional IAM Access Analyzer was blocked by an organization
+> service control policy in my sandbox account, so it is disabled by default
+> (`enable_access_analyzer = false`).
 | Area | Where |
 |------|-------|
 | Role and policy configuration (IaC) | `terraform/` |
