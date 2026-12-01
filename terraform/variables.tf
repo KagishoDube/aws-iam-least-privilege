@@ -28,3 +28,9 @@ variable "developer_trusted_account_id" {
   description = "Account whose MFA-authenticated users may assume the developer role"
   type        = string
 }
+
+variable "enable_access_analyzer" {
+  description = "Create an IAM Access Analyzer (needs permission; may be blocked by SCPs)"
+  type        = bool
+  default     = false
+}

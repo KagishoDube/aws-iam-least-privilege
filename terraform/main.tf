@@ -252,6 +252,7 @@ resource "aws_iam_role_policy_attachment" "auditor_view_only" {
 # 6. Access Analyzer: detect external / unused access
 # ---------------------------------------------------------------------------
 resource "aws_accessanalyzer_analyzer" "account" {
+  count         = var.enable_access_analyzer ? 1 : 0
   analyzer_name = "${var.project_name}-analyzer"
   type          = "ACCOUNT"
 }
